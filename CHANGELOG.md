@@ -1,5 +1,13 @@
 # Changelog
 
+## [v0.1.7](https://github.com/crstian19/gluetun-exporter/releases/tag/v0.1.7)
+
+[Compare to previous version](https://github.com/crstian19/gluetun-exporter/compare/v0.1.6...v0.1.7)
+
+### Bug Fixes
+
+- Update GitHub Actions (#32) ([875ff96](https://github.com/crstian19/gluetun-exporter/commit/875ff9621d20e71f355a0ac450051a89dcd34c69))
+
 ## [v0.1.6](https://github.com/crstian19/gluetun-exporter/releases/tag/v0.1.6)
 
 [Compare to previous version](https://github.com/crstian19/gluetun-exporter/compare/v0.1.5...v0.1.6)
