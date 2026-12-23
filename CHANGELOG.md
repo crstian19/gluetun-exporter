@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.1.7](https://github.com/crstian19/gluetun-exporter/releases/tag/v0.1.7)
+
+[Compare to previous version](https://github.com/crstian19/gluetun-exporter/compare/v0.1.6...v0.1.7)
+
+### Bug Fixes
+
+- Update GitHub Actions (#32) ([875ff96](https://github.com/crstian19/gluetun-exporter/commit/875ff9621d20e71f355a0ac450051a89dcd34c69))
+- Update alpine Docker tag to v3.25 (#36) ([4fd5c9f](https://github.com/crstian19/gluetun-exporter/commit/4fd5c9f31734a538514b6e9bda2d1584efc6b8c9))
+- Update dependency go to v1.27.5 (#37) ([6c7d174](https://github.com/crstian19/gluetun-exporter/commit/6c7d1743a9a102a907a1530df922cda4202eaf00))
+- Update golangci/golangci-lint-action action to v10 (#38) ([a135b84](https://github.com/crstian19/gluetun-exporter/commit/a135b846ccf01116256415a9453d125df00e4fcc))
+
 ## [v0.1.6](https://github.com/crstian19/gluetun-exporter/releases/tag/v0.1.6)
 
 [Compare to previous version](https://github.com/crstian19/gluetun-exporter/compare/v0.1.5...v0.1.6)
